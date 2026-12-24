@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Akari Asai</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar navbar-expand-sm fixed-top">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="mailto:aasai@andrew.cmu.edu"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://scholar.google.com/citations?user=gqB4u_wAAAAJ" target="_blank"><i class="ai ai-google-scholar"></i></a>
+                <a href="https://github.com/AkariAsai" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://twitter.com/AkariAsai" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="ml-auto">
+                <a class="nav-link active" href="index.html">About</a>
+                <a class="nav-link" href="#">Publications</a>
+                <a class="nav-link" href="award.html">Awards</a>
+                <a class="nav-link" href="#">Press & Talks</a>
+                <a class="nav-link" href="assets/pdf/attiamazhar_cv.pdf" target="_blank">CV</a>
+                <button id="light-toggle"><i class="fa-solid fa-sun"></i></button>
+            </div>
+        </div>
+    </nav>
+    <progress id="progress" value="0" max="100"></progress>
+
+    <div class="container main-content">
+        <div class="row">
+            <div class="col-md-8">
+                <h1><span class="font-weight-bold">Akari</span> Asai</h1>
+                <p class="small">Research Scientist @ <a href="https://allenai.org/" target="_blank">Allen Institute for AI</a><br>Assistant Professor @ <a href="https://www.cs.cmu.edu/" target="_blank">Carnegie Mellon University</a></p>
+                <p>I am an Assistant Professor at <a href="https://www.lti.cs.cmu.edu/" target="_blank">Language Technologies Institute</a>, with an affiliate appointment in <a href="https://ml.cmu.edu/" target="_blank">the Machine Learning Department</a> and a research scientist at <a href="https://allenai.org/" target="_blank">Allen Institute for AI</a>.</p>
+                <p><strong>Please read the <a href="https://akariasai.github.io/groups/" target="_blank">FAQ</a> before emailing me if you're interested in working with me.</strong></p>
+                <p>My Ph.D. pioneered <a href="https://acl2023-retrieval-lm.github.io/" target="_blank"><strong>Retrieval-Augmented LMs</strong></a>, LMs that integrate large-scale text data via retrieval during inference (<a href="assets/pdf/akari_phd_dissertation.pdf" target="_blank">thesis (PDF)</a>, <a href="https://www.youtube.com/watch?v=qnWyU9zryao" target="_blank">video (youtube)</a>.)</p>
+                
+                <h5 class="mt-4 font-weight-bold">Current Research Focus:</h5>
+                <ul>
+                    <li><strong>Developing Augmented LMs</strong>: We design, train, and deploy augmented LMs such as <a href="https://arxiv.org/abs/2310.11511" target="_blank">Self-RAG</a>, and <a href="https://arxiv.org/abs/2511.19399" target="_blank">DR Tulu</a>, <a href="https://arxiv.org/abs/2407.12854" target="_blank">MassiveDS</a>.</li>
+                    <li class="mt-2"><strong>Understanding Failure Modes</strong>: Projects such as <a href="https://arxiv.org/abs/2212.10511" target="_blank">When Not to Trust LMs</a>, <a href="https://arxiv.org/abs/2407.07087" target="_blank">CopyBench</a>, <a href="https://arxiv.org/abs/2510.17733" target="_blank">Binary RAR</a>.</li>
+                    <li class="mt-2"><strong>Deploying in High-Impact Domains</strong>: Examples include AI for science (<a href="https://arxiv.org/abs/2411.14199" target="_blank">OpenScholar</a>), AI for code <a href="https://arxiv.org/abs/2406.14497" target="_blank">CodeRAGBench</a>, and AI for linguistic equity (<a href="https://arxiv.org/abs/2010.11856" target="_blank">XORQA</a>, <a href="https://arxiv.org/abs/2305.06897" target="_blank">AfriQA</a>).</li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <img src="assets/img/prof_pic.jpg" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300'">
+            </div>
+        </div>
+
+        <h5 class="mt-5 font-weight-bold">news</h5>
+        <table class="table table-sm table-borderless news-table">
+            <tr><th>Apr 30, 2026</th><td><a href="https://arxiv.org/abs/2511.19399" target="_blank">DR Tulu</a> and <a href="https://arxiv.org/abs/2510.17733" target="_blank">Binary RAR</a> were accepted to ICML as Spotlight papers (top 2%)!</td></tr>
+            <tr><th>Apr 15, 2026</th><td>Our project received an <a href="https://www.laude.org/moonshots" target="_blank">Honorable Mention from Laude Moonshot Grant</a>.</td></tr>
+        </table>
+
+        <h5 class="mt-4 font-weight-bold">selected publications</h5>
+        <div class="pub-item">
+            <div class="pub-title">Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection</div>
+            <div class="pub-authors"><b>Akari Asai</b>, Zeqiu Wu, et al. In ICLR 2024</div>
+            <div class="pub-links">
+                <button onclick="toggleAbs(this)">ABS</button>
+                <a href="https://arxiv.org/pdf/2310.11511.pdf" target="_blank"><button>PDF</button></a>
+                <a href="https://github.com/AkariAsai/self-rag" target="_blank"><button>CODE</button></a>
+                <a href="https://selfrag.github.io/" target="_blank"><button>WEBSITE</button></a>
+            </div>
+            <div class="abs-box">Self-RAG enhances an LM's quality and factuality through retrieval and self-reflection. It trains a single LM that adaptively retrieves passages on-demand.</div>
+        </div>
+
+        <div class="pub-item">
+            <div class="pub-title">OpenScholar: Synthesizing Scientific Literature with Retrieval-Augmented LMs</div>
+            <div class="pub-authors"><b>Akari Asai</b>, Jacqueline He, et al. Nature 2026</div>
+            <div class="pub-links">
+                <button onclick="toggleAbs(this)">ABS</button>
+                <a href="https://www.nature.com/articles/s41586-025-10072-4" target="_blank"><button>PDF</button></a>
+                <a href="https://github.com/AkariAsai/OpenScholar" target="_blank"><button>CODE</button></a>
+                <a href="https://openscholar.allen.ai/" target="_blank"><button>WEBSITE</button></a>
+            </div>
+            <div class="abs-box">OpenScholar is a specialized retrieval-augmented LM that answers scientific queries by identifying relevant passages from 45 million open-access papers.</div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/no_defer.js"></script>
+</body>
+</html>
